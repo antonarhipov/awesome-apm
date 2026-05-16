@@ -49,6 +49,7 @@ A list of awesome APM (Application Performance Monitoring) tools & products (com
 * [Scouter](https://github.com/scouter-project/scouter)
 * [Sematext SPM](https://sematext.com/spm/)
 * [Sentry](https://sentry.io/)
+* [Sequins](https://sequins.dev)
 * [SiteScope](https://www.microfocus.com/en-us/products/sitescope-application-monitoring/overview)
 * [Skylight](https://www.skylight.io/)
 * [Splunk](https://www.splunk.com/en_us/observability/apm-application-performance-monitoring.html)
